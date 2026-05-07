@@ -1,0 +1,12 @@
+# After creating the storage account + container for remote state (see README),
+# either rename this file to backend.tf or merge into versions.tf, then run:
+#   terraform init -migrate-state
+#
+# terraform {
+#   backend "azurerm" {
+#     resource_group_name  = "rg-terraform-state"
+#     storage_account_name = "sttfstateYOURNAME"
+#     container_name       = "tfstate"
+#     key                  = "elekta-devops-assessment.tfstate"
+#   }
+# }
